@@ -33,7 +33,7 @@ Desarrollar una plataforma web que facilite la búsqueda y selección de escenar
 
 ## 5. Alcance del proyecto
 
-Sportfield está enfocado en ofrecer una plataforma web donde las personas puedan consultar diferentes escenarios deportivos y conocer sus características antes de elegir dónde jugar.
+Sportfield está enfocado en ofrecer una plataforma web donde las personas puedan consultar diferentes escenarios deportivos y conocer sus características antes de elegir dónde jugar. Saber donde y cuando jugar se vuelve una experiencia más rápida y eficiente.
 
 El proyecto contempla las siguientes secciones y funcionalidades:
 
