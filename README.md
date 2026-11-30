@@ -134,6 +134,21 @@ El proyecto se encuentra en desarrollo. Actualmente se trabaja en la construcci�
 - Agregar comentarios y calificaciones de los escenarios.
 - Incluir escenarios deportivos de diferentes ciudades.
 
+## 14 Estructura del proyecto
+
+El proyecto SportField está organizado en diferentes páginas HTML que permiten a los usuarios conocer los servicios disponibles y realizar sus reservas.
+
+### 15 Archivos principales
+
+- index.html: Página principal del sitio web.
+- canchas.html: Sección de información sobre las canchas deportivas.
+- reservas.html: Página destinada a las reservas.
+- nosotros.html: Información sobre el proyecto.
+- contacto.html: Página de contacto.
+
+### 16 Objetivo del proyecto
+
+Facilitar a los usuarios la búsqueda de escenarios deportivos y el proceso de reserva de canchas mediante una plataforma web.
 ---
 
 **SPORTFIELD**
